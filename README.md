@@ -4,13 +4,23 @@ Stage Ready is a VR app for practising public speaking. You put on a Quest heads
 
 I built it in Unity for Meta Quest 2. The speaking parts (speech recognition and the AI questions) run locally on the PC, so nothing you say leaves your machine.
 
+![The conference hall stage, seen from the audience](docs/screenshots/hall-stage.jpg)
+
 ## What's in it
 
 There are two practice scenes and a main menu.
 
 **Conference hall.** You start backstage next to a cue light. When you walk up, it turns green and chimes, and you head out to the podium. Press START SHOW and a 3-2-1 countdown runs on the presenter display. Then the house lights dim, the stage lights come up and the crowd goes quiet. Your slides play on the LED walls behind you. When you say "any questions?", people in the audience raise their hands, and you pick someone by pointing at them.
 
+| Backstage, where you start | What you see from the podium |
+| --- | --- |
+| ![Backstage corridor with the stage manager by the stage door](docs/screenshots/hall-backstage.jpg) | ![View from the podium over the audience](docs/screenshots/hall-podium.jpg) |
+
 **Board room.** You start in the corridor and walk in. Press START PITCH and talk. The board members are a CFO, a CTO, heads of marketing, operations, legal, sales and people, a strategy lead and a CEO. They follow what you're saying, and every so often one of them cuts in with a question about something you actually said. If your answer is vague, they push back. The CEO asks the last question and closes the meeting.
+
+| The board, from where you stand | Up close |
+| --- | --- |
+| ![The board room table seen from the presenter's spot](docs/screenshots/boardroom.jpg) | ![Three board members at the table, two typing on laptops](docs/screenshots/boardroom-members.jpg) |
 
 The audience isn't static. People sway a bit in their seats, look at you, glance at the slides and at each other. There's also a camera dolly on a track, a filming drone over the seats, moving-head stage lights, and haze in the light beams.
 
