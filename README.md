@@ -71,3 +71,7 @@ The rest of the project lives here:
 The people are from Microsoft's [Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) (MIT). The furniture, plants and sky HDRIs are from [Poly Haven](https://polyhaven.com), and the scanned materials are from [ambientCG](https://ambientcg.com). Both sites are CC0. Speech recognition uses [whisper.unity](https://github.com/Macoron/whisper.unity) (MIT), and the questions come from [Ollama](https://ollama.com) running Qwen2.5-3B-Instruct. The Qwen model's licence only allows non-commercial use. The XR rig and the interaction simulator come from Unity's VR template and the XR Interaction Toolkit samples.
 
 The textures, slides and sound effects were generated for this project, and the full list of assets with licences is in the detailed README.
+
+## Licence
+
+My own code and generated content are under the [MIT licence](LICENSE). Third-party assets and packages in the repo keep their original licences, listed above. The Unity template and sample files are under the Unity Companion License, and the Meta XR SDK is under Meta's own terms. The MIT licence doesn't cover any of those.
