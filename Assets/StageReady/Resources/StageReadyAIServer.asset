@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 149b843125aacf545b113d43b816f9ac, type: 3}
+  m_Name: StageReadyAIServer
+  m_EditorClassIdentifier: Assembly-CSharp::StageReady.AI.OllamaServerDefaults
+  serverUrl: https://arrival-travis-setup-incidence.trycloudflare.com
+  model: qwen2:7b
+  apiKey: 5537091052a0b32e3dbc50b86f485ccdeadeb7f86cddcdec
+  enabled: 1
+  speechOnServer: 1
+  speechUrl: 
+  speechModel: whisper-1
+  speechApiKey: 

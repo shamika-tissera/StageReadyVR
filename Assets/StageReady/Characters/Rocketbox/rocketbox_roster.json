@@ -1,0 +1,242 @@
+[
+ {
+  "id": "V01",
+  "name": "Business_Female_01",
+  "prefix": "f014",
+  "female": true,
+  "business": true,
+  "opacity": true
+ },
+ {
+  "id": "V02",
+  "name": "Business_Male_04",
+  "prefix": "m015",
+  "female": false,
+  "business": true,
+  "opacity": false
+ },
+ {
+  "id": "V03",
+  "name": "Business_Male_01",
+  "prefix": "m005",
+  "female": false,
+  "business": true,
+  "opacity": true
+ },
+ {
+  "id": "V04",
+  "name": "Business_Female_02",
+  "prefix": "f015",
+  "female": true,
+  "business": true,
+  "opacity": true
+ },
+ {
+  "id": "V05",
+  "name": "Business_Male_02",
+  "prefix": "m008",
+  "female": false,
+  "business": true,
+  "opacity": true
+ },
+ {
+  "id": "V06",
+  "name": "Business_Female_03",
+  "prefix": "f016",
+  "female": true,
+  "business": true,
+  "opacity": true
+ },
+ {
+  "id": "V07",
+  "name": "Business_Male_03",
+  "prefix": "m020",
+  "female": false,
+  "business": true,
+  "opacity": true
+ },
+ {
+  "id": "V08",
+  "name": "Business_Female_04",
+  "prefix": "f020",
+  "female": true,
+  "business": true,
+  "opacity": true
+ },
+ {
+  "id": "V09",
+  "name": "Business_Male_05",
+  "prefix": "m016",
+  "female": false,
+  "business": true,
+  "opacity": false
+ },
+ {
+  "id": "V10",
+  "name": "Female_Adult_01",
+  "prefix": "f001",
+  "female": true,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V11",
+  "name": "Male_Adult_01",
+  "prefix": "m002",
+  "female": false,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V12",
+  "name": "Female_Adult_02",
+  "prefix": "f002",
+  "female": true,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V13",
+  "name": "Male_Adult_03",
+  "prefix": "m004",
+  "female": false,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V14",
+  "name": "Male_Adult_09",
+  "prefix": "m017",
+  "female": false,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V15",
+  "name": "Female_Adult_03",
+  "prefix": "f003",
+  "female": true,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V16",
+  "name": "Male_Adult_05",
+  "prefix": "m009",
+  "female": false,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V17",
+  "name": "Female_Adult_05",
+  "prefix": "f005",
+  "female": true,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V18",
+  "name": "Male_Adult_07",
+  "prefix": "m013",
+  "female": false,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V19",
+  "name": "Female_Adult_07",
+  "prefix": "f007",
+  "female": true,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V20",
+  "name": "Business_Male_06",
+  "prefix": "m025",
+  "female": false,
+  "business": true,
+  "opacity": false
+ },
+ {
+  "id": "V21",
+  "name": "Female_Adult_08",
+  "prefix": "f008",
+  "female": true,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V22",
+  "name": "Male_Adult_08",
+  "prefix": "m014",
+  "female": false,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V23",
+  "name": "Female_Adult_09",
+  "prefix": "f009",
+  "female": true,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V24",
+  "name": "Male_Adult_12",
+  "prefix": "m007",
+  "female": false,
+  "business": false,
+  "opacity": false
+ },
+ {
+  "id": "V25",
+  "name": "Female_Adult_11",
+  "prefix": "f011",
+  "female": true,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V26",
+  "name": "Male_Adult_13",
+  "prefix": "m010",
+  "female": false,
+  "business": false,
+  "opacity": false
+ },
+ {
+  "id": "V27",
+  "name": "Female_Adult_13",
+  "prefix": "f019",
+  "female": true,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V28",
+  "name": "Business_Male_07",
+  "prefix": "m018",
+  "female": false,
+  "business": true,
+  "opacity": false
+ },
+ {
+  "id": "V29",
+  "name": "Female_Adult_14",
+  "prefix": "f017",
+  "female": true,
+  "business": false,
+  "opacity": true
+ },
+ {
+  "id": "V30",
+  "name": "Male_Adult_15",
+  "prefix": "m204",
+  "female": false,
+  "business": false,
+  "opacity": false
+ }
+]
